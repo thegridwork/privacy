@@ -1,6 +1,6 @@
 {
   "name": "gridwork-privacy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "mcpName": "io.github.thegridwork/privacy",
   "description": "MCP server that audits websites for GDPR, CCPA, and ePrivacy compliance — cookies, trackers, consent, and privacy policies",
   "repository": {
